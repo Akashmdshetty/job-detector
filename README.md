@@ -1,74 +1,141 @@
-# Fake Job & Internship Detection System 🚨
+# 🛡️ Job Scam Detector Extension
 
-This project uses a combination of Rule-Based NLP and a Memory-Based system (SQLite) to detect fake jobs and prevent students/professionals from falling victim to scams. It includes a Chrome Extension for user interaction seamlessly on job sites alongside a Flask backend to fulfill the NLP and DB operations.
-
-## Features
-- **Chrome Extension UI:** Shows Real/Fake label, Risk Score (0-100), and flags suspicious keywords.
-- **Memory-Based Fraud Detection:** Checks memory (SQLite) before running the model. This is quick and powerful for highly-reported scams.
-- **NLP/Model Analysis:** Flag keywords like "pay fee", "security deposit", "whatsapp only".
-- **Dynamic Highlighting:** Highlights the suspicious words directly on the webpage for easy visual cues.
-- **User "Report" System:** A convenient "Report as Scam" function allowing users to save the job profile permanently as fake.
+🚀 A **Chrome Extension powered by Machine Learning & NLP** that detects fraudulent job postings in real-time and helps users avoid scams.
 
 ---
 
-## 🏗️ Project Structure
+## 🌍 Problem Statement
+
+Online job scams are rapidly increasing, targeting job seekers with fake opportunities to steal money or personal data.
+These scams often mimic legitimate listings, making them difficult to detect manually.
+
+Machine learning and NLP can be used to identify suspicious patterns in job descriptions and metadata ([GitHub][1]).
+
+---
+
+## 💡 Solution
+
+This project provides a **browser-based extension** that analyzes job-related content and flags potential scams instantly.
+
+👉 It works directly inside your browser, making detection:
+
+* ⚡ Fast
+* 🧠 Intelligent
+* 🛡️ Real-time
+
+---
+
+## 🚀 Features
+
+* 🔍 Real-time job scam detection
+* 🧠 NLP-based text analysis
+* 🚨 Alerts for suspicious job postings
+* 🌐 Works directly in browser (Chrome Extension)
+* ⚡ Lightweight and easy to use
+
+Browser-based detection systems can classify content and alert users instantly during browsing, improving security awareness ([GitHub][2]).
+
+---
+
+## 🧠 How It Works
+
+1. User visits a job posting
+2. Extension extracts content
+3. Text is analyzed using ML/NLP techniques
+4. Model predicts:
+
+   * ✅ Legitimate
+   * ❌ Scam
+5. User gets instant alert
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** HTML, CSS, JavaScript (Chrome Extension APIs)
+* **AI/ML:** NLP, TF-IDF, Machine Learning models
+* **Tools:** Python (model training), Scikit-learn
+
+---
+
+## 📁 Project Structure
+
+```bash id="2s8kql"
+job-scam-detector-extension/
+│── manifest.json
+│── popup.html
+│── popup.js
+│── content.js
+│── background.js
+│── model/
+│── assets/
 ```
-Fake_Job_Detection/
-│
-├── backend/
-│   ├── app.py              # Flask server API endpoints
-│   ├── database.py         # SQLite memory database logic
-│   ├── model.py            # AI / NLP rule analysis model
-│   ├── requirements.txt    # Python dependencies
-│   └── scam_jobs.db        # SQLite DB (Generated Automatically)
-│
-└── extension/
-    ├── manifest.json       # Chrome Manifest v3 
-    ├── content.js          # Injected into webpage to read job info & highlight text
-    ├── popup.html          # Extension UI
-    ├── popup.js            # Talks between UI and Backend API
-    └── styles.css          # Styling for Extension UI
+
+---
+
+## ⚙️ Installation (Chrome)
+
+1. Clone the repo
+
+```bash id="m1p2z7"
+git clone https://github.com/Akashmdshetty/job-scam-detector-extension.git
 ```
 
----
+2. Open Chrome
+   👉 Go to: `chrome://extensions/`
 
-## 🚀 Setup Instructions
+3. Enable:
+   👉 **Developer Mode**
 
-### 1. Backend Setup
-You must have Python installed.
+4. Click:
+   👉 **Load Unpacked**
 
-1. Open your terminal/command prompt.
-2. Navigate to the `backend` folder:
-   ```bash
-   cd "Fake_Job_Detection\backend"
-   ```
-3. Install the dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Run the Flask Server:
-   ```bash
-   python app.py
-   ```
-The server will start locally at `http://127.0.0.1:5000/`. Keep this terminal window open.
+5. Select the project folder
 
-### 2. Extension Setup (Chrome)
-1. Open Google Chrome.
-2. Go to the URL bar and type: `chrome://extensions/`
-3. Enable **Developer Mode** (toggle switch on the top right).
-4. Click on **Load unpacked** (top left).
-5. Select the `Fake_Job_Detection\extension` folder on your computer.
-6. The extension will now appear in your browser. Pin it to the toolbar for easy access!
+✅ Extension is now ready to use
 
 ---
 
-## 🛠️ How to Use
+## 🎯 Use Case
 
-1. Go to any job site like **LinkedIn**, **Naukri**, or even a standard career page.
-2. Click on the **Job Fraud Detector** extension icon.
-3. Click the **"Analyze Job"** button.
-4. The system will grab the title, company, and description, then:
-   - Check its Memory Database (if it was previously marked/reported as fake, it will instantly alert you).
-   - If not in memory, it will perform NLP testing and generate a **Risk Score** out of 100.
-5. Watch the webpage: **Suspicious words are highlighted in red instantly!**
-6. Find a scam? Hit the **Report as Scam** button! The system will store the company/job-role in its memory and flag it for anyone else encountering it.
+* Job seekers checking listings
+* Students applying for internships
+* Anyone browsing job portals
+
+---
+
+## 🚀 Future Improvements
+
+* 🤖 AI model accuracy improvements
+* 📊 Risk scoring system
+* 🌐 Integration with job platforms
+* 📱 Cross-browser support
+
+---
+
+## 🌟 Why This Project?
+
+* Combines **AI + Cybersecurity**
+* Solves a **real-world problem**
+* Works as a **usable product (not just a model)**
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/Akashmdshetty
+* LinkedIn: https://www.linkedin.com/in/akash-m-d-b1a82b31a
+* Email: [aakashdshetty@gmail.com](mailto:aakashdshetty@gmail.com)
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ and share it!
+
+---
+
+⚡ *Protecting users from scams using intelligent systems.*
+
+[1]: https://github.com/sindhubhattarai/Capstone-Project?utm_source=chatgpt.com "detecting fake job posting using NLP and Machine Learning"
+[2]: https://github.com/arvind-rs/phishing_detector?utm_source=chatgpt.com "arvind-rs/phishing_detector: Chrome extension to detect ..."
